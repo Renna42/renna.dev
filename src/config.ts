@@ -78,6 +78,11 @@ export const FRIENDS: FriendObject[] = [
     description: "#Android",
     link: "https://blog.canyie.top/",
   },
+  {
+    name: "Lite",
+    description: "在拆解与重构之间，辨认事物原本的纹理。",
+    link: "https://blog.lite.rip",
+  },
 ];
 
 export const GRAY_MODE: boolean = false;
